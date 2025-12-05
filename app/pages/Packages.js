@@ -234,6 +234,17 @@ export default function Packages() {
                   </tbody>
                 </table>
               </div>
+              {/* Included items */}
+              <div className="mt-3 text-sm text-gray-600">
+                <strong>Including:</strong>
+                <ul className="list-disc list-inside mt-1">
+                  <li>Unlimited water</li>
+                  <li>Helmet</li>
+                  <li>Camel ride</li>
+                  <li>Experience guide</li>
+                  <li>Sand boarding</li>
+                </ul>
+              </div>
             </div>
 
             {/* Footer */}
@@ -408,6 +419,17 @@ export default function Packages() {
                         ))}
                       </tbody>
                     </table>
+                  </div>
+                  {/* Included items */}
+                  <div className="mt-3 text-sm text-gray-600">
+                    <strong>Including:</strong>
+                    <ul className="list-disc list-inside mt-1">
+                      <li>Unlimited water</li>
+                      <li>Helmet</li>
+                      <li>Camel ride</li>
+                      <li>Experience guide</li>
+                      <li>Sand boarding</li>
+                    </ul>
                   </div>
                 </div>
 

@@ -12,7 +12,7 @@ import quadbike3 from "../../assets/images/services/quad-bike-tours-03.webp";
 import polarisImg from "../../assets/images/home/POLARIS-BUGGIES.webp";
 import twoseatercanambuggy from "../../assets/images/services/two-seater-canam-buggy-tour.webp";
 import fourseatercanambuggy from "../../assets/images/services/four-seater-canam-buggy-tour.webp";
-import { usePathname } from "next/navigation";
+import { usePathname, useRouter } from "next/navigation";
 import QuickEnquiryModal from "./QuickEnquiryModal";
 import { PHNumber } from "../phone";
 
@@ -21,6 +21,7 @@ export default function Packages() {
   const [open, setOpen] = useState(false);
   const [selectedService, setSelectedService] = useState(null);
   const pathname = usePathname();
+  const router = useRouter();
 
   // Polaris dune buggy
   const tab1 = [
@@ -260,6 +261,14 @@ export default function Packages() {
               </button>
               <button
                 onClick={() => {
+                  // Fire Google Ads conversion on WhatsApp click
+                  try {
+                    if (typeof window !== "undefined" && typeof window.gtag === "function") {
+                      window.gtag("event", "conversion", {
+                        send_to: "AW-590496370/LVlICOGz4qgbEPKEyZkC",
+                      });
+                    }
+                  } catch (_) {}
                   // Replace with your WhatsApp number (with country code, no + or leading zeros)
 
                   // Current date & time
@@ -286,6 +295,9 @@ export default function Packages() {
                     `https://wa.me/${PHNumber}?text=${encodedMessage}`,
                     "_blank"
                   );
+
+                  // Also navigate to thank-you page in current tab
+                  try { router.push("/thank-you"); } catch (_) {}
                 }}
                 className="bg-[#f05b00] hover:bg-[#fa670c] w-full flex items-center justify-center gap-x-2 rounded-br-xl text-white font-semibold transition-colors duration-200 text-sm "
               >
@@ -444,7 +456,43 @@ export default function Packages() {
                   >
                     ENQUIRY NOW
                   </button>
-                  <button className="bg-[#f05b00] hover:bg-[#fa670c] w-full flex items-center justify-center gap-x-2 rounded-br-xl text-white font-semibold transition-colors duration-200">
+                  <button
+                    onClick={() => {
+                      // Fire Google Ads conversion on WhatsApp click
+                      try {
+                        if (typeof window !== "undefined" && typeof window.gtag === "function") {
+                          window.gtag("event", "conversion", {
+                            send_to: "AW-590496370/LVlICOGz4qgbEPKEyZkC",
+                          });
+                        }
+                      } catch (_) {}
+
+                      const now = new Date();
+                      const formattedDate = now.toLocaleString("en-IN", {
+                        dateStyle: "medium",
+                        timeStyle: "short",
+                      });
+
+                      const whatsappMessage = `
+📌 *Quick Enquiry*
+
+✨ *Interested in:* ${service.title}
+
+🕒 *Submitted on:* ${formattedDate}
+    `;
+
+                      const encodedMessage = encodeURIComponent(whatsappMessage);
+
+                      window.open(
+                        `https://wa.me/${PHNumber}?text=${encodedMessage}`,
+                        "_blank"
+                      );
+
+                      // Also navigate to thank-you page in current tab
+                      try { router.push("/thank-you"); } catch (_) {}
+                    }}
+                    className="bg-[#f05b00] hover:bg-[#fa670c] w-full flex items-center justify-center gap-x-2 rounded-br-xl text-white font-semibold transition-colors duration-200"
+                  >
                     <FaWhatsapp className="w-5 h-5" /> WHATSAPP NOW
                   </button>
                 </div>

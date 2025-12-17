@@ -1,9 +1,11 @@
 "use client";
 import { useState } from "react";
+import { useRouter } from "next/navigation";
 import { X } from "lucide-react";
 import { PHNumber } from "../phone";
 
 export default function QuickEnquiryModal({ isOpen, onClose, serviceName }) {
+  const router = useRouter();
   const [formData, setFormData] = useState({
     name: "",
     email: "",
@@ -46,6 +48,15 @@ export default function QuickEnquiryModal({ isOpen, onClose, serviceName }) {
     // Encode message for URL
     const encodedMessage = encodeURIComponent(whatsappMessage);
 
+    // Fire Google Ads conversion (WhatsApp enquiry submit)
+    try {
+      if (typeof window !== "undefined" && typeof window.gtag === "function") {
+        window.gtag("event", "conversion", {
+          send_to: "AW-590496370/LVlICOGz4qgbEPKEyZkC",
+        });
+      }
+    } catch (_) {}
+
     // Open WhatsApp in new tab
     window.open(`https://wa.me/${PHNumber}?text=${encodedMessage}`, "_blank");
 
@@ -55,6 +66,11 @@ export default function QuickEnquiryModal({ isOpen, onClose, serviceName }) {
     email: "",
     phone: "",
     message: "",})
+
+    // Navigate to thank-you page to ensure conversion fires on page view as well
+    try {
+      router.push("/thank-you");
+    } catch (_) {}
   };
 
   return (

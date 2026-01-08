@@ -38,6 +38,22 @@ export default function Packages() {
       ],
     },
     {
+      id: "polaris-1000-bbq",
+      title: "Two seat Polaris 1000cc buggy — 1 hour + 5★ BBQ Dinner",
+      duration: "Tour duration: 1 Hour ride + Premium 5-star Barbecue (BBQ) Dinner",
+      age: "Driver age: 16+ ",
+      image: twoseaterbuggytour,
+      pricing: [
+        { duration: "1 Hour + BBQ Dinner", newPrice: 999 },
+      ],
+      includes: [
+        "Camel ride",
+        "Sand protection glass",
+        "Unlimited water",
+        "Sand boarding",
+      ],
+    },
+    {
       id: "four-seater",
       title: "four seater buggy tour",
       duration: "Tour duration: 30 Minutes, 1, 2 ",
@@ -225,7 +241,7 @@ export default function Packages() {
                           {price.duration}
                         </td>
                         <td className="border-r border-gray-300 px-4 py-2 text-sm font-semibold text-gray-500">
-                          <s>{price.oldPrice} AED</s>
+                          {price.oldPrice != null ? <s>{price.oldPrice} AED</s> : <span>—</span>}
                         </td>
                         <td className="px-4 py-2 text-[#f05b00] font-bold text-sm">
                           {price.newPrice} AED
@@ -239,11 +255,15 @@ export default function Packages() {
               <div className="mt-3 text-sm text-gray-600">
                 <strong>Including:</strong>
                 <ul className="list-disc list-inside mt-1">
-                  <li>Unlimited water</li>
-                  <li>Helmet</li>
-                  <li>Camel ride</li>
-                  <li>Experience guide</li>
-                  <li>Sand boarding</li>
+                  {(service.includes ?? [
+                    "Unlimited water",
+                    "Helmet",
+                    "Camel ride",
+                    "Experience guide",
+                    "Sand boarding",
+                  ]).map((item, i) => (
+                    <li key={i}>{item}</li>
+                  ))}
                 </ul>
               </div>
             </div>

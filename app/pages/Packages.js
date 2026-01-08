@@ -6,6 +6,7 @@ import { FaWhatsapp } from "react-icons/fa";
 import twoseaterbuggytour from "../../assets/images/services/two-seater-buggy-tour.webp";
 import fourseaterbuggytour from "../../assets/images/services/four-seater-buggy-tour.webp";
 import oneseaterbuggytour from "../../assets/images/services/one-seater-buggy-tour.webp";
+import polaris1000cc from "../../assets/images/services/1000cc.webp";
 import quadbike1 from "../../assets/images/services/quad-bike-tours.webp";
 import quadbike2 from "../../assets/images/services/quad-bike-tours-02.webp";
 import quadbike3 from "../../assets/images/services/quad-bike-tours-03.webp";
@@ -42,7 +43,7 @@ export default function Packages() {
       title: "Two seat Polaris 1000cc buggy — 1 hour + 5★ BBQ Dinner",
       duration: "Tour duration: 1 Hour ride + Premium 5-star Barbecue (BBQ) Dinner",
       age: "Driver age: 16+ ",
-      image: twoseaterbuggytour,
+      image: polaris1000cc,
       pricing: [
         { duration: "1 Hour + BBQ Dinner", newPrice: 999 },
       ],

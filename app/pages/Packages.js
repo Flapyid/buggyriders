@@ -33,8 +33,8 @@ export default function Packages() {
       age: "Driver age: 16+ ",
       image: twoseaterbuggytour,
       pricing: [
-        { duration: "30 Minutes", oldPrice: 665, newPrice: 299 },
-        { duration: "1 Hour", oldPrice: 1165, newPrice: 599 },
+        { duration: "30 Minutes", oldPrice: 665, newPrice: 399 },
+        { duration: "1 Hour", oldPrice: 1165, newPrice: 699 },
         { duration: "2 Hours", oldPrice: 2167, newPrice: 1300 },
       ],
     },

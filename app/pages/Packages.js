@@ -29,7 +29,7 @@ export default function Packages() {
     {
       id: "two-seater",
       title: "two seater buggy tour",
-      duration: "Tour duration: 30 Minutes, 1, 2 Hours ",
+      duration: "Tour duration: 30 Minutes, 1, 2 Hours.",
       age: "Driver age: 16+ ",
       image: twoseaterbuggytour,
       pricing: [

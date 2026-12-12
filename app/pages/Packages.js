@@ -96,7 +96,7 @@ export default function Packages() {
       duration: "Tour duration: 1 Hour",
       age: "Driver age: 16+ ",
       image: quadbike2,
-      pricing: [{ duration: "1 Hour", oldPrice: 398, newPrice: 249 }],
+      pricing: [{ duration: "1 Hour", oldPrice: 398, newPrice: 149 }],
     },
     {
       id: "quad3",
@@ -104,7 +104,7 @@ export default function Packages() {
       duration: "Tour duration: 2 Hour",
       age: "Driver age: 16+ ",
       image: quadbike3,
-      pricing: [{ duration: "2 Hours", oldPrice: 598, newPrice: 399 }],
+      pricing: [{ duration: "2 Hours", oldPrice: 598, newPrice: 299 }],
     },
   ];
 
@@ -117,9 +117,9 @@ export default function Packages() {
       age: "Driver age: 16+ ",
       image: twoseatercanambuggy,
       pricing: [
-        { duration: "30 MINUTES", oldPrice: 998, newPrice: 599 },
-        { duration: "1 HOUR", oldPrice: 1582, newPrice: 949 },
-        { duration: "2 HOUR", oldPrice: 2750, newPrice: 1650 },
+        { duration: "30 MINUTES", oldPrice: 998, newPrice: 449 },
+        { duration: "1 HOUR", oldPrice: 1582, newPrice: 849 },
+        { duration: "2 HOUR", oldPrice: 2750, newPrice: 1699 },
       ],
     },
     {
@@ -129,9 +129,9 @@ export default function Packages() {
       age: "Driver age: 16+ ",
       image: fourseatercanambuggy,
       pricing: [
-        { duration: "30 MINUTES", oldPrice: 998, newPrice: 599 },
-        { duration: "1 HOUR", oldPrice: 1582, newPrice: 949 },
-        { duration: "2 HOUR", oldPrice: 2750, newPrice: 1650 },
+        { duration: "30 MINUTES", oldPrice: 998, newPrice: 449 },
+        { duration: "1 HOUR", oldPrice: 1582, newPrice: 849 },
+        { duration: "2 HOUR", oldPrice: 2750, newPrice: 1699 },
       ],
     },
   ];

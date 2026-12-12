@@ -40,7 +40,7 @@ export default function OurRides() {
             age: 'Driver age: 16+ ',
             image: quadbike2,
             pricing: [
-                { duration: "1 HOUR", oldPrice: 298, newPrice: 249 },
+                { duration: "1 HOUR", oldPrice: 298, newPrice: 149 },
 
             ],
         },
@@ -51,7 +51,7 @@ export default function OurRides() {
             age: 'Driver age: 16+ ',
             image: quadbike3,
             pricing: [
-                { duration: "2 HOUR", oldPrice: 478, newPrice: 399 },
+                { duration: "2 HOUR", oldPrice: 478, newPrice: 299 },
 
             ],
         },
@@ -136,7 +136,7 @@ export default function OurRides() {
                                 exhilarating off-road adventure with our 2024 Polaris Dune Buggies or
                                 Turbo Buggies, available in one-seater, two-seater, and four-seater
                                 options. Choose from thrilling 30-minute, 1-hour, or 2-hour tours for
-                                an unforgettable desert experience, starting at 399 AED, and let your
+                                an unforgettable desert experience, starting at 280 AED, and let your
                                 adventurous spirit out, suitable for drivers aged 16 and above.
                             </p>
 

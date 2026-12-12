@@ -9,6 +9,7 @@ import quadbike1 from "../../assets/images/services/quad-bike-tours.webp"
 import quadbike2 from "../../assets/images/services/quad-bike-tours-02.webp"
 import quadbike3 from "../../assets/images/services/quad-bike-tours-03.webp"
 import Packages from "../pages/Packages";
+import { quad } from "../data/prices";
 import { usePathname } from "next/navigation";
 import { useEffect, useState } from "react";
 import { motion } from "framer-motion";
@@ -29,7 +30,7 @@ export default function OurRides() {
             age: 'Driver age: 16+ ',
             image: quadbike1,
             pricing: [
-                { duration: "30 MINUTES", oldPrice: 178, newPrice: 149 },
+                quad[0],
 
             ],
         },
@@ -40,7 +41,7 @@ export default function OurRides() {
             age: 'Driver age: 16+ ',
             image: quadbike2,
             pricing: [
-                { duration: "1 HOUR", oldPrice: 298, newPrice: 149 },
+                quad[1],
 
             ],
         },
@@ -51,7 +52,7 @@ export default function OurRides() {
             age: 'Driver age: 16+ ',
             image: quadbike3,
             pricing: [
-                { duration: "2 HOUR", oldPrice: 478, newPrice: 299 },
+                quad[2],
 
             ],
         },

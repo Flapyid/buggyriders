@@ -66,13 +66,13 @@ export default function AboutPage() {
       {/* Floating Buttons */}
       <div className="fixed bottom-6 left-6 flex flex-col gap-4">
         <a
-          href="tel:+971000000000"
+          href="tel:+971586825316"
           className="w-14 h-14 rounded-full bg-green-600 flex items-center justify-center text-white text-2xl shadow-lg"
         >
           <FaPhone />
         </a>
         <a
-          href="https://wa.me/971000000000"
+          href="https://wa.me/971586825316"
           target="_blank"
           className="w-14 h-14 rounded-full bg-[#25D366] flex items-center justify-center text-white text-2xl shadow-lg"
         >

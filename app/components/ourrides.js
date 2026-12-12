@@ -40,7 +40,7 @@ export default function OurRides() {
             age: 'Driver age: 16+ ',
             image: quadbike2,
             pricing: [
-                { duration: "1 HOUR", oldPrice: 298, newPrice: 249 },
+                { duration: "1 HOUR", oldPrice: 298, newPrice: 149 },
 
             ],
         },
@@ -51,7 +51,7 @@ export default function OurRides() {
             age: 'Driver age: 16+ ',
             image: quadbike3,
             pricing: [
-                { duration: "2 HOUR", oldPrice: 478, newPrice: 399 },
+                { duration: "2 HOUR", oldPrice: 478, newPrice: 299 },
 
             ],
         },

@@ -97,7 +97,7 @@ export function generateStructuredData({
   description = defaultSEO.description,
   url = baseUrl,
   image = `${baseUrl}/logo.jpg`,
-  telephone = "+971588826558", // From phone.js
+  telephone = "+971586825316", // From phone.js
   address = {
     streetAddress: "Dubai Desert",
     addressLocality: "Dubai",

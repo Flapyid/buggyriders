@@ -197,13 +197,13 @@ Hello, my name is ${formData.firstName}${formData.lastName}.
           <div className="bg-[#0b163f] text-white p-15 rounded-2xl text-center">
             <h3 className="text-lg font-bold mb-2">LET’S TALK</h3>
             <p className="flex items-center justify-center gap-2">
-              <Phone size={18} /> 056 884 7236
+              <Phone size={18} /> 058 682 5316
             </p>
             <p className="flex items-center justify-center gap-2">
-              <Smartphone size={18} /> +971 56 884 7236
+              <Smartphone size={18} /> +971 58 682 5316
             </p>
             <p className="flex items-center justify-center gap-2">
-              <MessageCircle size={18} /> +971 5888 26558
+              <MessageCircle size={18} /> +971 58 682 5316
             </p>
           </div>
         </div>

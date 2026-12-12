@@ -1,7 +1,7 @@
 import { blogs } from "./data/blog";
 
 export default function sitemap() {
-  const baseUrl = "https://buggyriders.ae"; // Update with actual domain
+  const baseUrl = "https://buggyriders.com"; 
   
   // Static pages
   const staticPages = [

@@ -37,7 +37,7 @@ export default function DynamicSEO() {
       // Update canonical URL
       const canonicalLink = document.querySelector('link[rel="canonical"]');
       if (canonicalLink) {
-        canonicalLink.setAttribute('href', `https://buggyriders.ae${seoData.path}`);
+        canonicalLink.setAttribute('href', `https://buggyriders.com${seoData.path}`);
       }
 
       // Update Open Graph tags
@@ -53,7 +53,7 @@ export default function DynamicSEO() {
 
       const ogUrl = document.querySelector('meta[property="og:url"]');
       if (ogUrl) {
-        ogUrl.setAttribute('content', `https://buggyriders.ae${seoData.path}`);
+        ogUrl.setAttribute('content', `https://buggyriders.com${seoData.path}`);
       }
     }
   }, [pathname]);

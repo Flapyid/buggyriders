@@ -1,13 +1,13 @@
 // app/utils/seo.js
 
-const baseUrl = "https://buggyriders.ae"; // Canonical production domain
+const baseUrl = "https://buggyriders.com"; // Canonical production domain
 const siteName = "Buggy Riders Dubai";
 const businessName = "Buggy Riders";
 
 export const defaultSEO = {
-  title: "Buggy Riders Dubai - Premier Dune Buggy Rental & Desert Adventures",
-  description: "Experience the ultimate desert adventure with Buggy Riders Dubai. Premium dune buggy rentals, quad bike tours, and thrilling desert safaris in Dubai's stunning desert landscape.",
-  keywords: "dune buggy dubai, desert safari dubai, quad bike rental dubai, desert adventure tours, dubai desert activities, buggy rental uae",
+  title: "Dune Buggy Dubai from 280 AED - Polaris & Can-Am Rides | Buggy Riders",
+  description: "Book a dune buggy in Dubai: Polaris 2-seater from 280 AED (30 min), Can-Am Maverick from 449 AED, quad bikes from 149 AED. Guided desert rides with helmets and refreshments. WhatsApp +971 58 682 5316.",
+  keywords: "dune buggy dubai, can am dubai, polaris buggy dubai, desert safari dubai, quad bike rental dubai, desert adventure tours, dubai desert activities, buggy rental uae",
   author: "Buggy Riders Dubai",
   language: "en",
   robots: "index, follow",
@@ -25,7 +25,7 @@ export function generateMetadata({
   modifiedTime,
   noIndex = false
 }) {
-  const fullTitle = title ? `${title} | ${siteName}` : defaultSEO.title;
+  const fullTitle = title && title !== defaultSEO.title ? `${title} | ${siteName}` : defaultSEO.title;
   const fullDescription = description || defaultSEO.description;
   const fullKeywords = keywords ? `${keywords}, ${defaultSEO.keywords}` : defaultSEO.keywords;
   const canonicalUrl = `${baseUrl}${path}`;
@@ -168,13 +168,13 @@ export function generateStructuredData({
 
 export const servicesSEO = {
   dunebuggy: {
-    title: "Dune Buggy Rental Dubai - Extreme Desert Adventures",
-    description: "Experience the thrill of dune buggy racing in Dubai's golden desert. Professional guided tours, top-quality vehicles, and unforgettable desert adventures await.",
-    keywords: "dune buggy rental dubai, desert buggy tours, dubai dune buggy experience, off-road desert adventure",
+    title: "Dune Buggy Rental Dubai from 280 AED - Polaris & Can-Am",
+    description: "Dune buggy rental in Dubai desert: Polaris 2-seater 280 AED for 30 min, 560 AED for 1 hour. Can-Am Maverick X RS from 449 AED. Guided rides, safety gear included. Book on WhatsApp.",
+    keywords: "dune buggy rental dubai, can am rental dubai, polaris rzr dubai, desert buggy tours, dubai dune buggy experience, off-road desert adventure",
     path: "/dunebuggy"
   },
   quadbike: {
-    title: "Quad Bike Rental Dubai - Desert ATV Adventures", 
+    title: "Quad Bike Dubai from 149 AED - Desert ATV Rides", 
     description: "Explore Dubai's stunning desert landscape on powerful quad bikes. Safe, guided ATV tours with professional instruction for all skill levels.",
     keywords: "quad bike rental dubai, atv tours dubai, desert quad biking, dubai off-road adventures",
     path: "/quadbike"

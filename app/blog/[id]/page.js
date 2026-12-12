@@ -38,7 +38,7 @@ export default function BlogDetail({ params }) {
     "@type": "BlogPosting",
     "headline": blog.title,
     "description": blog.excerpt,
-    "image": blog.image?.src || "https://buggyriders.ae/og-image.jpg",
+    "image": blog.image?.src || "https://buggyriders.com/og-image.jpg",
     "datePublished": blog.date,
     "author": {
       "@type": "Organization",
@@ -49,12 +49,12 @@ export default function BlogDetail({ params }) {
       "name": "Buggy Riders Dubai",
       "logo": {
         "@type": "ImageObject",
-        "url": "https://buggyriders.ae/logo.jpg"
+        "url": "https://buggyriders.com/logo.jpg"
       }
     },
     "mainEntityOfPage": {
       "@type": "WebPage",
-      "@id": `https://buggyriders.ae/blog/${blog.id}`
+      "@id": `https://buggyriders.com/blog/${blog.id}`
     }
   };
 

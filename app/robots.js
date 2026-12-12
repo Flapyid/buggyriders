@@ -1,5 +1,5 @@
 export default function robots() {
-  const baseUrl = "https://buggyriders.ae"; // Update with actual domain
+  const baseUrl = "https://buggyriders.com"; 
   
   return {
     rules: [

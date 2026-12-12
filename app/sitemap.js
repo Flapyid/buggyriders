@@ -11,6 +11,7 @@ export default function sitemap() {
     '/gallery',
     '/blog',
     '/dunebuggy',
+    '/canam',
     '/quadbike',
     '/desertadventure'
   ];

@@ -7,6 +7,7 @@ import twoseaterbuggytour from "../../assets/images/services/two-seater-buggy-to
 import fourseaterbuggytour from "../../assets/images/services/four-seater-buggy-tour.webp";
 import oneseaterbuggytour from "../../assets/images/services/one-seater-buggy-tour.webp";
 import polaris1000cc from "../../assets/images/services/1000cc.webp";
+import rzrProR2000cc from "../../assets/images/services/polaris-rzr-pro-r-2000cc.webp";
 import quadbike1 from "../../assets/images/services/quad-bike-tours.webp";
 import quadbike2 from "../../assets/images/services/quad-bike-tours-02.webp";
 import quadbike3 from "../../assets/images/services/quad-bike-tours-03.webp";
@@ -26,6 +27,18 @@ export default function Packages() {
 
   // Polaris dune buggy
   const tab1 = [
+    {
+      id: "rzr-pro-r-2000",
+      title: "2000cc Polaris RZR Pro R buggy tour",
+      duration: "225 HP · Tour duration: 30 Minutes, 1, 2 Hours",
+      age: "Driver age: 16+ ",
+      image: rzrProR2000cc,
+      pricing: [
+        { duration: "30 Minutes", oldPrice: 998, newPrice: 449 },
+        { duration: "1 Hour", oldPrice: 1582, newPrice: 849 },
+        { duration: "2 Hours", oldPrice: 2750, newPrice: 1699 },
+      ],
+    },
     {
       id: "two-seater",
       title: "two seater buggy tour",

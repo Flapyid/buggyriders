@@ -1,5 +1,5 @@
 import { generateMetadata as generateSEOMetadata, servicesSEO, generateStructuredData } from "../utils/seo";
-import HomePage from "../page";
+import HomePage from "../HomeClient";
 
 export const metadata = generateSEOMetadata(servicesSEO.desertadventure);
 

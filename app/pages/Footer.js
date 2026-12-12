@@ -129,6 +129,7 @@ Here are my details:
             <h3 className="font-bold mb-3 uppercase text-gray-800">SERVICES</h3>
             <ul className="space-y-2 text-gray-600">
               <li><a href="/dunebuggy" className="hover:text-orange-600">Dune Buggy Tours</a></li>
+              <li><a href="/canam" className="hover:text-orange-600">Can-Am Buggy Dubai</a></li>
               <li><a href="/quadbike" className="hover:text-orange-600">Quad Bike Tours</a></li>
               <li><a href="/desertadventure" className="hover:text-orange-600">Desert Safari</a></li>
             </ul>

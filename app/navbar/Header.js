@@ -65,6 +65,12 @@ const Header = () => {
               Dune Buggy Tours
             </Link>
             <Link
+              href="/canam"
+              className={`${isActive("/canam")} transition duration-300`}
+            >
+              Can-Am
+            </Link>
+            <Link
               href="/quadbike"
               className={`${isActive("/quadbike")} transition duration-300`}
             >
@@ -135,6 +141,13 @@ const Header = () => {
         className="pb-2 border-b border-gray-400/40"
       >
         Dune Buggy Tours
+      </Link>
+      <Link
+        href="/canam"
+        onClick={toggleMobileMenu}
+        className="pb-2 border-b border-gray-400/40"
+      >
+        Can-Am Buggy
       </Link>
       <Link
         href="/quadbike"

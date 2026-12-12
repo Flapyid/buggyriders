@@ -173,6 +173,12 @@ export const servicesSEO = {
     keywords: "dune buggy rental dubai, can am rental dubai, polaris rzr dubai, desert buggy tours, dubai dune buggy experience, off-road desert adventure",
     path: "/dunebuggy"
   },
+  canam: {
+    title: "Can-Am Buggy Dubai from 449 AED - Maverick 2 & 4 Seat",
+    description: "Ride a Can-Am Maverick dune buggy in Dubai desert: 449 AED for 30 min, 849 AED for 1 hour, 1699 AED for 2 hours. 2 and 4 seats, guided ride, safety gear included. Book on WhatsApp.",
+    keywords: "can am dubai, can am buggy dubai, can am maverick dubai, can am rental dubai, can-am desert ride dubai",
+    path: "/canam"
+  },
   quadbike: {
     title: "Quad Bike Dubai from 149 AED - Desert ATV Rides", 
     description: "Explore Dubai's stunning desert landscape on powerful quad bikes. Safe, guided ATV tours with professional instruction for all skill levels.",

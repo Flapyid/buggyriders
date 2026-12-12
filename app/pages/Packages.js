@@ -17,6 +17,7 @@ import fourseatercanambuggy from "../../assets/images/services/four-seater-canam
 import { usePathname, useRouter } from "next/navigation";
 import QuickEnquiryModal from "./QuickEnquiryModal";
 import { PHNumber } from "../phone";
+import { polarisTwoSeater, canAm, quad } from "../data/prices";
 
 export default function Packages() {
   const [activeTab, setActiveTab] = useState("tab1");
@@ -45,11 +46,7 @@ export default function Packages() {
       duration: "Tour duration: 30 Minutes, 1, 2 Hours.",
       age: "Driver age: 16+ ",
       image: twoseaterbuggytour,
-      pricing: [
-        { duration: "30 Minutes", oldPrice: 665, newPrice: 280 },
-        { duration: "1 Hour", oldPrice: 1165, newPrice: 560 },
-        { duration: "2 Hours", oldPrice: 2167, newPrice: 1000 },
-      ],
+      pricing: polarisTwoSeater,
     },
     {
       id: "polaris-1000-bbq",
@@ -73,11 +70,7 @@ export default function Packages() {
       duration: "Tour duration: 30 Minutes, 1, 2 ",
       age: "Driver age: 16+ ",
       image: fourseaterbuggytour,
-      pricing: [
-        { duration: "30 Minutes", oldPrice: 665, newPrice: 280 },
-        { duration: "1 Hour", oldPrice: 1165, newPrice: 560 },
-        { duration: "2 Hours", oldPrice: 2167, newPrice: 1000 },
-      ],
+      pricing: polarisTwoSeater,
     },
     {
       id: "one-seater",
@@ -101,7 +94,7 @@ export default function Packages() {
       duration: "Tour duration: 30 Minutes ",
       age: "Driver age: 16+ ",
       image: quadbike1,
-      pricing: [{ duration: "30 Minutes", oldPrice: 248, newPrice: 149 }],
+      pricing: [quad[0]],
     },
     {
       id: "quad2",
@@ -109,7 +102,7 @@ export default function Packages() {
       duration: "Tour duration: 1 Hour",
       age: "Driver age: 16+ ",
       image: quadbike2,
-      pricing: [{ duration: "1 Hour", oldPrice: 398, newPrice: 149 }],
+      pricing: [quad[1]],
     },
     {
       id: "quad3",
@@ -117,7 +110,7 @@ export default function Packages() {
       duration: "Tour duration: 2 Hour",
       age: "Driver age: 16+ ",
       image: quadbike3,
-      pricing: [{ duration: "2 Hours", oldPrice: 598, newPrice: 299 }],
+      pricing: [quad[2]],
     },
   ];
 
@@ -129,11 +122,7 @@ export default function Packages() {
       duration: "Tour duration: 30 Minutes, 1, 2",
       age: "Driver age: 16+ ",
       image: twoseatercanambuggy,
-      pricing: [
-        { duration: "30 MINUTES", oldPrice: 998, newPrice: 449 },
-        { duration: "1 HOUR", oldPrice: 1582, newPrice: 849 },
-        { duration: "2 HOUR", oldPrice: 2750, newPrice: 1699 },
-      ],
+      pricing: canAm,
     },
     {
       id: "canam-4",
@@ -141,11 +130,7 @@ export default function Packages() {
       duration: "Tour duration: 30 Minutes, 1, 2",
       age: "Driver age: 16+ ",
       image: fourseatercanambuggy,
-      pricing: [
-        { duration: "30 MINUTES", oldPrice: 998, newPrice: 449 },
-        { duration: "1 HOUR", oldPrice: 1582, newPrice: 849 },
-        { duration: "2 HOUR", oldPrice: 2750, newPrice: 1699 },
-      ],
+      pricing: canAm,
     },
   ];
 
@@ -376,6 +361,9 @@ export default function Packages() {
                 for those looking for an adrenaline-fueled adventure, thanks to
                 innovative features and cutting-edge technology
               </p>
+              <a href="/canam" className="inline-block mt-6 px-6 py-3 bg-orange-600 hover:bg-orange-700 text-white font-semibold rounded-full">
+                Can-Am prices &amp; booking: from 449 AED
+              </a>
               <button
                 style={{ backgroundColor: "#DF6618" }}
                 className="mt-8  text-white px-6 py-3 rounded-full font-semibold transition"

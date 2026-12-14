@@ -16,24 +16,7 @@ export default function DesertAdventurePage() {
         { name: "Home", path: "/" },
         { name: "Desert Safari", path: "/desertadventure" }
       ]
-    }),
-    {
-      "@context": "https://schema.org",
-      "@type": "Product", 
-      "name": "Desert Safari Dubai",
-      "description": "Experience comprehensive desert safari packages with dune bashing, camel rides, and traditional entertainment",
-      "brand": {
-        "@type": "Brand",
-        "name": "Buggy Riders Dubai"
-      },
-      "category": "Desert Adventure Tours",
-      "offers": {
-        "@type": "Offer",
-        "availability": "https://schema.org/InStock",
-        "priceRange": "$$",
-        "priceCurrency": "AED"
-      }
-    }
+    })
   ];
 
   return (

@@ -31,12 +31,17 @@ export default function DuneBuggyPage() {
         "name": "Buggy Riders Dubai"
       },
       "category": "Desert Adventure Tours",
-      "offers": {
+      "offers": [
+        ...polarisTwoSeater.map((r) => ({ ...r, label: "Polaris 2-Seater" })),
+        ...canAm.map((r) => ({ ...r, label: "Can-Am Maverick" })),
+      ].map((r) => ({
         "@type": "Offer",
+        "name": `${r.label} ${r.duration}`,
+        "price": r.newPrice,
+        "priceCurrency": "AED",
         "availability": "https://schema.org/InStock",
-        "priceRange": "$$",
-        "priceCurrency": "AED"
-      }
+        "url": "https://buggyriders.com/dunebuggy"
+      }))
     },
     faqSchema(buggyFaqs)
   ];

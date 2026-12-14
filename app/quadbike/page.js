@@ -31,12 +31,14 @@ export default function QuadBikePage() {
         "name": "Buggy Riders Dubai"
       },
       "category": "Desert Adventure Tours",
-      "offers": {
+      "offers": quad.map((r) => ({
         "@type": "Offer",
+        "name": `Quad Bike ${r.duration}`,
+        "price": r.newPrice,
+        "priceCurrency": "AED",
         "availability": "https://schema.org/InStock",
-        "priceRange": "$$",
-        "priceCurrency": "AED"
-      }
+        "url": "https://buggyriders.com/quadbike"
+      }))
     },
     faqSchema(quadFaqs)
   ];

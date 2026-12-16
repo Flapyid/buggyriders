@@ -1,4 +1,5 @@
 "use client";
+import { waUrl, captureLeadSource } from "./utils/whatsapp";
 
 import { useEffect, useState } from "react";
 import { usePathname, useRouter } from "next/navigation";
@@ -29,6 +30,10 @@ export default function ClientLayout({ children }) {
       router.push("/admin/dashboard");
     }
   }, [pathname, router]);
+
+  useEffect(() => {
+    captureLeadSource();
+  }, []);
 
   useEffect(() => {
     // 🔥 Add leads from every page visit
@@ -94,7 +99,7 @@ export default function ClientLayout({ children }) {
           {/* WhatsApp with pulsing effect */}
           <a
             href={`https://wa.me/${PHNumber}`}
-            onClick={trackConversion}
+            onClick={(e) => { trackConversion(); e.currentTarget.href = waUrl("Hi Buggy Riders, I want to book a ride."); }}
             aria-label="WhatsApp Buggy Riders"
             target="_blank"
             rel="noopener noreferrer"

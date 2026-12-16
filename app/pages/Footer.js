@@ -1,4 +1,5 @@
 "use client";
+import { tagMessage } from "../utils/whatsapp";
 
 import { usePathname } from "next/navigation";
 import {
@@ -47,7 +48,7 @@ Here are my details:
 📞 Phone: ${phone}`;
 
     window.open(
-      `https://wa.me/${PHNumber}?text=${encodeURIComponent(message)}`,
+      `https://wa.me/${PHNumber}?text=${encodeURIComponent(tagMessage(message))}`,
       "_blank"
     );
   }}

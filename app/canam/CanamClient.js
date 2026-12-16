@@ -1,4 +1,5 @@
 "use client";
+import { tagMessage } from "../utils/whatsapp";
 import { useState } from "react";
 import Image from "next/image";
 import { FaWhatsapp, FaPhoneAlt } from "react-icons/fa";
@@ -17,7 +18,7 @@ const cards = [
 function openWhatsApp(title, duration) {
   trackConversion();
   const msg = `Hi Buggy Riders, I want to book: ${title}${duration ? ` (${duration})` : ""}. Date / time: `;
-  window.open(`https://wa.me/${PHNumber}?text=${encodeURIComponent(msg)}`, "_blank");
+  window.open(`https://wa.me/${PHNumber}?text=${encodeURIComponent(tagMessage(msg))}`, "_blank");
 }
 
 export default function CanamClient() {

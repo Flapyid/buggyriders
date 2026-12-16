@@ -1,4 +1,5 @@
 "use client";
+import { tagMessage } from "../utils/whatsapp";
 import { useState } from "react";
 import Image from "next/image";
 import { motion } from "framer-motion";
@@ -307,7 +308,7 @@ export default function Packages() {
     `;
 
                   // Encode message for URL
-                  const encodedMessage = encodeURIComponent(whatsappMessage);
+                  const encodedMessage = encodeURIComponent(tagMessage(whatsappMessage));
 
                   // Open WhatsApp
                   window.open(
@@ -503,7 +504,7 @@ export default function Packages() {
 🕒 *Submitted on:* ${formattedDate}
     `;
 
-                      const encodedMessage = encodeURIComponent(whatsappMessage);
+                      const encodedMessage = encodeURIComponent(tagMessage(whatsappMessage));
 
                       window.open(
                         `https://wa.me/${PHNumber}?text=${encodedMessage}`,

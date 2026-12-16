@@ -1,4 +1,5 @@
 "use client";
+import { tagMessage } from "../utils/whatsapp";
 
 import { useState } from "react";
 import Image from "next/image";
@@ -37,7 +38,7 @@ Hello, my name is ${formData.firstName}${formData.lastName}.
 
     // Redirect to WhatsApp
     window.open(
-      `https://wa.me/${PHNumber}?text=${encodeURIComponent(message)}`,
+      `https://wa.me/${PHNumber}?text=${encodeURIComponent(tagMessage(message))}`,
       "_blank"
     );
   };

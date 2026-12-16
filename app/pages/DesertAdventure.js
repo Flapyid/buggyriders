@@ -1,3 +1,4 @@
+import { tagMessage } from "../utils/whatsapp";
 import { CheckCircle } from "lucide-react";
 import React, { useState } from "react";
 import img1 from "../../assets/images/desert-adventure/private-desert-safari-dubai.webp";
@@ -143,7 +144,7 @@ export default function DesertAdventure() {
 🕒 *Submitted on:* ${formattedDate}
     `;
 
-    const encodedMessage = encodeURIComponent(whatsappMessage);
+    const encodedMessage = encodeURIComponent(tagMessage(whatsappMessage));
     window.open(`https://wa.me/${PHNumber}?text=${encodedMessage}`, "_blank");
   };
 

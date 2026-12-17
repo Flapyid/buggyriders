@@ -1,5 +1,6 @@
 "use client";
 import { tagMessage } from "../utils/whatsapp";
+import { trackWhatsApp } from "../utils/track";
 import { useState } from "react";
 import Image from "next/image";
 import { motion } from "framer-motion";
@@ -311,6 +312,7 @@ export default function Packages() {
                   const encodedMessage = encodeURIComponent(tagMessage(whatsappMessage));
 
                   // Open WhatsApp
+                  trackWhatsApp();
                   window.open(
                     `https://wa.me/${PHNumber}?text=${encodedMessage}`,
                     "_blank"
@@ -506,6 +508,7 @@ export default function Packages() {
 
                       const encodedMessage = encodeURIComponent(tagMessage(whatsappMessage));
 
+                      trackWhatsApp();
                       window.open(
                         `https://wa.me/${PHNumber}?text=${encodedMessage}`,
                         "_blank"

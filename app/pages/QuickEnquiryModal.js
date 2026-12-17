@@ -1,5 +1,6 @@
 "use client";
 import { tagMessage } from "../utils/whatsapp";
+import { trackWhatsApp } from "../utils/track";
 import { useState } from "react";
 import { useRouter } from "next/navigation";
 import { X } from "lucide-react";
@@ -49,14 +50,7 @@ export default function QuickEnquiryModal({ isOpen, onClose, serviceName }) {
     // Encode message for URL
     const encodedMessage = encodeURIComponent(tagMessage(whatsappMessage));
 
-    // Fire Google Ads conversion (WhatsApp enquiry submit)
-    try {
-      if (typeof window !== "undefined" && typeof window.gtag === "function") {
-        window.gtag("event", "conversion", {
-          send_to: "AW-590496370/LVlICOGz4qgbEPKEyZkC",
-        });
-      }
-    } catch (_) {}
+    trackWhatsApp();
 
     // Open WhatsApp in new tab
     window.open(`https://wa.me/${PHNumber}?text=${encodedMessage}`, "_blank");

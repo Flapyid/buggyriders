@@ -1,5 +1,6 @@
 "use client";
 import { waUrl } from "../utils/whatsapp";
+import { trackWhatsApp, trackCall } from "../utils/track";
 import { PHNumber } from "../phone";
 import { useState } from "react";
 import { FaBars, FaPhone, FaWhatsapp } from "react-icons/fa";
@@ -69,13 +70,14 @@ export default function AboutPage() {
       <div className="fixed bottom-6 left-6 flex flex-col gap-4">
         <a
           href={`tel:+${PHNumber}`}
+          onClick={trackCall}
           className="w-14 h-14 rounded-full bg-green-600 flex items-center justify-center text-white text-2xl shadow-lg"
         >
           <FaPhone />
         </a>
         <a
           href={`https://wa.me/${PHNumber}`}
-          onClick={(e) => { e.currentTarget.href = waUrl("Hi Buggy Riders, I want to book a ride."); }}
+          onClick={(e) => { trackWhatsApp(); e.currentTarget.href = waUrl("Hi Buggy Riders, I want to book a ride."); }}
           target="_blank"
           className="w-14 h-14 rounded-full bg-[#25D366] flex items-center justify-center text-white text-2xl shadow-lg"
         >

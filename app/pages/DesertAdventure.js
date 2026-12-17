@@ -1,4 +1,5 @@
 import { tagMessage } from "../utils/whatsapp";
+import { trackWhatsApp } from "../utils/track";
 import { CheckCircle } from "lucide-react";
 import React, { useState } from "react";
 import img1 from "../../assets/images/desert-adventure/private-desert-safari-dubai.webp";
@@ -145,6 +146,7 @@ export default function DesertAdventure() {
     `;
 
     const encodedMessage = encodeURIComponent(tagMessage(whatsappMessage));
+    trackWhatsApp();
     window.open(`https://wa.me/${PHNumber}?text=${encodedMessage}`, "_blank");
   };
 

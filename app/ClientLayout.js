@@ -14,7 +14,7 @@ import { addLeadIfAllowed } from "./utils/leadService";
 import Gallery from "./pages/Gallery";
 import { FaWhatsapp, FaPhoneAlt, FaChevronUp } from "react-icons/fa"; // ✅ added FaChevronUp
 import { PHNumber } from "./phone";
-import { trackConversion } from "./utils/track";
+import { trackWhatsApp, trackCall } from "./utils/track";
 // DynamicSEO removed: migrating to route-level metadata for SSR benefits
 
 export default function ClientLayout({ children }) {
@@ -89,7 +89,7 @@ export default function ClientLayout({ children }) {
           {/* Call Button */}
           <a
             href={`tel:+${PHNumber}`}
-            onClick={trackConversion}
+            onClick={trackCall}
             aria-label="Call Buggy Riders"
             className="flex items-center justify-center mb-3 w-12 h-12 rounded-full bg-green-600 text-white shadow-lg hover:bg-green-700 transition"
           >
@@ -99,7 +99,7 @@ export default function ClientLayout({ children }) {
           {/* WhatsApp with pulsing effect */}
           <a
             href={`https://wa.me/${PHNumber}`}
-            onClick={(e) => { trackConversion(); e.currentTarget.href = waUrl("Hi Buggy Riders, I want to book a ride."); }}
+            onClick={(e) => { trackWhatsApp(); e.currentTarget.href = waUrl("Hi Buggy Riders, I want to book a ride."); }}
             aria-label="WhatsApp Buggy Riders"
             target="_blank"
             rel="noopener noreferrer"

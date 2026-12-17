@@ -1,4 +1,5 @@
 import { PHNumber } from "../phone";
+import { trackWhatsApp } from "./track";
 
 // Remembers where a visitor came from (Google Ads, Meta ads or plain website)
 // so every WhatsApp message from the site starts with a visible source tag.
@@ -34,4 +35,10 @@ export function tagMessage(text) {
 
 export function waUrl(text) {
   return `https://wa.me/${PHNumber}?text=${encodeURIComponent(tagMessage(text))}`;
+}
+
+// Opens WhatsApp with a source-tagged message and records the conversion.
+export function openWhatsApp(text) {
+  trackWhatsApp();
+  if (typeof window !== "undefined") window.open(waUrl(text), "_blank");
 }

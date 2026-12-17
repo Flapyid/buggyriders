@@ -1,5 +1,6 @@
 "use client";
 import { tagMessage } from "../utils/whatsapp";
+import { trackWhatsApp } from "../utils/track";
 
 import { useState } from "react";
 import Image from "next/image";
@@ -37,6 +38,7 @@ Hello, my name is ${formData.firstName}${formData.lastName}.
     `;
 
     // Redirect to WhatsApp
+    trackWhatsApp();
     window.open(
       `https://wa.me/${PHNumber}?text=${encodeURIComponent(tagMessage(message))}`,
       "_blank"

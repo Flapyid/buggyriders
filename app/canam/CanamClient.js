@@ -8,7 +8,7 @@ import fourSeat from "../../assets/images/services/four-seater-canam-buggy-tour.
 import QuickEnquiryModal from "../pages/QuickEnquiryModal";
 import { PHNumber } from "../phone";
 import { canAm } from "../data/prices";
-import { trackConversion } from "../utils/track";
+import { trackWhatsApp, trackCall } from "../utils/track";
 
 const cards = [
   { id: "canam-2", title: "Can-Am Maverick 2-Seater", image: twoSeat },
@@ -16,7 +16,7 @@ const cards = [
 ];
 
 function openWhatsApp(title, duration) {
-  trackConversion();
+  trackWhatsApp();
   const msg = `Hi Buggy Riders, I want to book: ${title}${duration ? ` (${duration})` : ""}. Date / time: `;
   window.open(`https://wa.me/${PHNumber}?text=${encodeURIComponent(tagMessage(msg))}`, "_blank");
 }
@@ -41,7 +41,7 @@ export default function CanamClient() {
             <button onClick={() => openWhatsApp("Can-Am Maverick")} className="px-8 py-4 bg-green-500 hover:bg-green-600 text-white font-bold text-lg rounded-full flex items-center justify-center gap-2 shadow-lg">
               <FaWhatsapp className="text-2xl" /> Book on WhatsApp
             </button>
-            <a href={`tel:+${PHNumber}`} onClick={trackConversion} className="px-8 py-4 bg-white text-orange-600 font-bold text-lg rounded-full flex items-center justify-center gap-2 shadow-lg">
+            <a href={`tel:+${PHNumber}`} onClick={trackCall} className="px-8 py-4 bg-white text-orange-600 font-bold text-lg rounded-full flex items-center justify-center gap-2 shadow-lg">
               <FaPhoneAlt /> Call +971 58 682 5316
             </a>
           </div>

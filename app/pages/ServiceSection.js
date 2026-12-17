@@ -1,4 +1,4 @@
-import { waUrl } from "../utils/whatsapp";
+import { openWhatsApp } from "../utils/whatsapp";
 import { FaWhatsapp } from "react-icons/fa";
 import { PHNumber } from "../phone";
 
@@ -46,10 +46,7 @@ export default function ServicesSection() {
 
            <button
   onClick={() =>
-    window.open(
-      waUrl("Hello! I am interested in your services."),
-      "_blank"
-    )
+    openWhatsApp("Hello! I am interested in your services.")
   }
   className="mt-6 flex items-center justify-center gap-2 bg-orange-500 text-white py-3 px-6 rounded-lg font-semibold hover:bg-orange-600 transition-all"
 >

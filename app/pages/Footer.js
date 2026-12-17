@@ -1,5 +1,6 @@
 "use client";
 import { tagMessage } from "../utils/whatsapp";
+import { trackWhatsApp } from "../utils/track";
 
 import { usePathname } from "next/navigation";
 import {
@@ -47,6 +48,7 @@ Here are my details:
 📧 Email: ${email}
 📞 Phone: ${phone}`;
 
+    trackWhatsApp();
     window.open(
       `https://wa.me/${PHNumber}?text=${encodeURIComponent(tagMessage(message))}`,
       "_blank"

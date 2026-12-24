@@ -42,7 +42,7 @@ export default function CanamClient() {
               <FaWhatsapp className="text-2xl" /> Book on WhatsApp
             </button>
             <a href={`tel:+${PHNumber}`} onClick={trackCall} className="px-8 py-4 bg-white text-orange-600 font-bold text-lg rounded-full flex items-center justify-center gap-2 shadow-lg">
-              <FaPhoneAlt /> Call +971 58 682 5316
+              <FaPhoneAlt /> Call +971 58 882 6558
             </a>
           </div>
         </div>

@@ -4,7 +4,7 @@ const p = (arr) => arr.map((x) => `${x.duration}: ${x.newPrice} AED`).join(", ")
 
 const booking = {
   q: "How do I book a ride?",
-  a: "Message us on WhatsApp or call +971 58 682 5316, or use the enquiry button on this page. Tell us your date, time and number of people and we confirm your slot.",
+  a: "Message us on WhatsApp or call +971 58 882 6558, or use the enquiry button on this page. Tell us your date, time and number of people and we confirm your slot.",
 };
 const included = {
   q: "What is included in the ride?",

@@ -200,13 +200,13 @@ Hello, my name is ${formData.firstName}${formData.lastName}.
           <div className="bg-[#0b163f] text-white p-15 rounded-2xl text-center">
             <h3 className="text-lg font-bold mb-2">LET’S TALK</h3>
             <p className="flex items-center justify-center gap-2">
-              <Phone size={18} /> 058 682 5316
+              <Phone size={18} /> 058 882 6558
             </p>
             <p className="flex items-center justify-center gap-2">
-              <Smartphone size={18} /> +971 58 682 5316
+              <Smartphone size={18} /> +971 58 882 6558
             </p>
             <p className="flex items-center justify-center gap-2">
-              <MessageCircle size={18} /> +971 58 682 5316
+              <MessageCircle size={18} /> +971 58 882 6558
             </p>
           </div>
         </div>

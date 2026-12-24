@@ -6,7 +6,7 @@ const businessName = "Buggy Riders";
 
 export const defaultSEO = {
   title: "Dune Buggy Dubai from 280 AED - Polaris & Can-Am Rides | Buggy Riders",
-  description: "Book a dune buggy in Dubai: Polaris 2-seater from 280 AED (30 min), Can-Am Maverick from 449 AED, quad bikes from 149 AED. Guided desert rides with helmets and refreshments. WhatsApp +971 58 682 5316.",
+  description: "Book a dune buggy in Dubai: Polaris 2-seater from 280 AED (30 min), Can-Am Maverick from 449 AED, quad bikes from 149 AED. Guided desert rides with helmets and refreshments. WhatsApp +971 58 882 6558.",
   keywords: "dune buggy dubai, can am dubai, polaris buggy dubai, desert safari dubai, quad bike rental dubai, desert adventure tours, dubai desert activities, buggy rental uae",
   author: "Buggy Riders Dubai",
   language: "en",
@@ -97,7 +97,7 @@ export function generateStructuredData({
   description = defaultSEO.description,
   url = baseUrl,
   image = `${baseUrl}/logo.jpg`,
-  telephone = "+971586825316", // From phone.js
+  telephone = "+971588826558", // From phone.js
   address = {
     streetAddress: "Dubai Desert",
     addressLocality: "Dubai",
